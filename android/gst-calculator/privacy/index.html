@@ -12,7 +12,8 @@
   p { margin: 0 0 10px; text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
   .date { color: #6b6e75; text-align: left; }
   a { color: #b85600; }
-  @media (max-width: 600px) { p { text-align: left; hyphens: manual; -webkit-hyphens: manual; } }
+  p { hyphenate-limit-chars: 5 2 2; -webkit-hyphenate-limit-before: 2; -webkit-hyphenate-limit-after: 2; }
+  @media (max-width: 600px) { body { font-size: 15px; padding: 18px 14px 40px; } h1 { font-size: 1.4rem; } p { word-spacing: -0.03em; } }
   hr { border: 0; border-top: 1px solid #dcdee2; margin: 36px 0 8px; }
 </style>
 </head>
